@@ -1,0 +1,10 @@
+# Local logs and editor state
+debug.log
+.vscode/*.log
+
+# Keep voucher or account credential images out of version control
+00-Exam-Admin/*Voucher*.png
+
+# OS metadata
+Thumbs.db
+.DS_Store
